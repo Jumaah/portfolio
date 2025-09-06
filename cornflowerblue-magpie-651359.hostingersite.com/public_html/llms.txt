@@ -1,0 +1,7 @@
+## Pages
+- [- Wiz CVs](/about): Learn about Wiz CVs, our AI-powered CV generation platform that helps professionals create ATS-optimized resumes in English and Arabic.
+- [- Wiz CVs](/cvgenerator): Create your professional CV with AI assistance. Fill out the form and let our AI generate an ATS-optimized resume for you.
+- [- Wiz CVs](/cvresult): Your AI-generated professional CV is ready for download and use.
+- [- Wiz CVs](/contact): Get in touch with Wiz CVs team. Send us your questions, feedback, or suggestions about our AI-powered CV generation service.
+- [- Wiz CVs](/services): Discover our comprehensive CV generation services including AI-powered creation, ATS optimization, PDF export, and multilingual support.
+- [Wiz CVs - منشئ السيرة الذاتية بالذكاء الاصطناعي](/home): أنشئ سيرة ذاتية احترافية ومحسنة لأنظمة التوظيف فوراً بالذكاء الاصطناعي، مع دعم للغتين العربية والإنجليزية.
